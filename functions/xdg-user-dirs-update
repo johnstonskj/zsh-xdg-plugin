@@ -51,7 +51,7 @@ get_opts() {
             ;;
         --set)
             OPT_SET="${2}"
-            if [[ ! "${OPT_SET}" =~ ^(DESKTOP|DOWNLOAD|TEMPLATES|PUBLICSHARE|DOCUMENTS|MUSIC|PICTURES|VIDEOS)$ ]] ; then
+            if [[ ! "${OPT_SET}" =~ ^(DESKTOP|DOCUMENTS|DOWNLOAD|MUSIC|PICTURES|PROJECTS|PUBLICSHARE|TEMPLATES|VIDEOS)$ ]] ; then
                 echo "Error: invalid NAME (${OPT_SET})"
                 return ${EC_ARG_ERROR}
             fi
