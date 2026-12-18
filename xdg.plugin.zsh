@@ -92,18 +92,18 @@ xdg_plugin_init() {
     else
         @zplugins_envvar_save xdg XDG_DESKTOP_DIR
         typeset -g XDG_DESKTOP_DIR="${HOME}/Desktop"
+        @zplugins_envvar_save xdg XDG_DOCUMENTS_DIR
+        typeset -g XDG_DOCUMENTS_DIR="${HOME}/Documents"
         @zplugins_envvar_save xdg XDG_DOWNLOAD_DIR
         typeset -g XDG_DOWNLOAD_DIR="${HOME}/Downloads"
         @zplugins_envvar_save xdg XDG_TEMPLATES_DIR
         typeset -g XDG_TEMPLATES_DIR="${HOME}/Templates"
-        @zplugins_envvar_save xdg XDG_PUBLICSHARE_DIR
-        typeset -g XDG_PUBLICSHARE_DIR="${HOME}/Public"
-        @zplugins_envvar_save xdg XDG_DOCUMENTS_DIR
-        typeset -g XDG_DOCUMENTS_DIR="${HOME}/Documents"
         @zplugins_envvar_save xdg XDG_MUSIC_DIR
         typeset -g XDG_MUSIC_DIR="${HOME}/Music"
         @zplugins_envvar_save xdg XDG_PICTURES_DIR
         typeset -g XDG_PICTURES_DIR="${HOME}/Pictures"
+        @zplugins_envvar_save xdg XDG_PUBLICSHARE_DIR
+        typeset -g XDG_PUBLICSHARE_DIR="${HOME}/Public"
         @zplugins_envvar_save xdg XDG_VIDEOS_DIR
         typeset -g XDG_VIDEOS_DIR="${HOME}/Movies"
     fi
