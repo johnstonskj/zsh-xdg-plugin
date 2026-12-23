@@ -12,7 +12,7 @@ typeset -gi EC_SUCCESS
 
 declare package="${1}"
 declare create_if_not_exists="${2}"
-declare package_path="${XDG_CONFIG_HOME}/${package}"
+declare package_path="${XDG_CONFIG_HOME:-${HOME}/.config}/${package}"
 
 if [[ ! -d "${package_path}" && "${create_if_not_exists}" =~ (#i)(create|true|yes|1) ]]; then
     mkdir -p "${package_path}"
