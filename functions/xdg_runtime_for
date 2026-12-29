@@ -10,9 +10,9 @@ builtin emulate -L zsh
 
 typeset -gi EC_SUCCESS
 
-declare package="${1}"
-declare create_if_not_exists="${2}"
-declare package_path="${XDG_RUNTIME_HOME}/${package}"
+typeset package="${1}"
+typeset create_if_not_exists="${2}"
+typeset package_path="${XDG_RUNTIME_HOME}/${package}"
 
 if [[ ! -d "${package_path}" && "${create_if_not_exists}" =~ (#i)(create|true|yes|1) ]]; then
     mkdir -p "${package_path}"

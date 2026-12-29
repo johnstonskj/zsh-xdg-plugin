@@ -7,7 +7,7 @@ typeset -gi EC_ARG_ERROR
 typeset -gi EC_EXISTS_ERROR
 typeset -gi EC_NOT_FOUND_ERROR
 
-declare CMD_NAME="${0:t}"
+typeset CMD_NAME="${0:t}"
 
 usage() {
     echo "Update XDG user dir configuration"
@@ -22,11 +22,11 @@ usage() {
     echo "            Sets the XDG user dir with the given name."
 }
 
-declare OPT_FORCE=1
-declare OPT_OUTPUT=
-declare OPT_SET=
-declare OPT_SET_PATH=
-declare OPT_MKDIR=0
+typeset OPT_FORCE=1
+typeset OPT_OUTPUT=
+typeset OPT_SET=
+typeset OPT_SET_PATH=
+typeset OPT_MKDIR=0
 
 get_opts() {
     # shellcheck disable=SC2155

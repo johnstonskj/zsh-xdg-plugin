@@ -2,5 +2,5 @@
 
 emulate -L zsh
 
-declare package="${1}"
+typeset package="${1}"
 [[ -d $(xdg_runtime_for "${package}") ]]

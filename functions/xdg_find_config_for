@@ -11,11 +11,11 @@ builtin emulate -L zsh
 typeset -gi EC_SUCCESS
 typeset -gi EC_ERROR
 
-declare package="${1}"
-declare -a config_dirs
+typeset package="${1}"
+typeset -a config_dirs
 IFS=':' read -r -A config_dirs <<< "${XDG_CONFIG_DIRS}"
 
-declare config_dir
+typeset config_dir
 for config_dir in "${config_dirs[@]}"; do
     if [[ -d "${config_dir}/${package}" ]]; then
         printf '%s' "${config_dir}/${package}"

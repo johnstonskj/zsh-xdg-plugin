@@ -1,4 +1,4 @@
 # shellcheck shell=bash # -*- mode: sh; eval: (sh-set-shell "zsh") -*-
 
-declare package="${1}"
+typeset package="${1}"
 [[ -d $(xdg_cache_for "${package}") ]]

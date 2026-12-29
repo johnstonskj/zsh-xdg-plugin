@@ -6,7 +6,7 @@
 # @version: 0.1.1
 # @license: MIT AND Apache-2.0
 #
-# ### Public Variables
+# ### Variables
 #
 # * `XDG_USE_MACOS_LIBRARY`; if set, use the Apple _File System Programming
 #   Guide_ for directories rather than the POSIX versions.

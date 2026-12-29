@@ -4,7 +4,7 @@ builtin emulate -L zsh
 
 typeset -gi EC_SUCCESS
 
-declare user_dirs_file="${XDG_CONFIG_HOME:-${HOME}/.config}/user-dirs.dirs"
+typeset user_dirs_file="${XDG_CONFIG_HOME:-${HOME}/.config}/user-dirs.dirs"
 
 if [[ -f "${user_dirs_file}" ]] ; then
     # shellcheck disable=SC1090
@@ -15,7 +15,7 @@ if [[ -z "" ]]; then
     echo "${HOME}"
 else
     # shellcheck disable=SC2034
-    declare var_name="XDG_${1}_DIR"
+    typeset var_name="XDG_${1}_DIR"
     echo "${(P)var_name}"
 fi
 
