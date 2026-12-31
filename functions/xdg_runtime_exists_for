@@ -1,6 +1,0 @@
-# shellcheck shell=bash # -*- mode: sh; eval: (sh-set-shell "zsh") -*-
-
-emulate -L zsh
-
-typeset package="${1}"
-[[ -d $(xdg_runtime_for "${package}") ]]
